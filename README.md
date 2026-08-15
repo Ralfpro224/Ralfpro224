@@ -1,15 +1,13 @@
 <h1 align="center">Hi 👋, I'm Ralfpro224</h1>
-<h3 align="center">A passionate frontend developer from Germany</h3>
+<h3 align="center">A passionate Network Engineer from Germany</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ralfpro224&label=Profile%20views&color=0e75b6&style=flat" alt="ralfpro224" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ralfpro224" alt="ralfpro224" /></a> </p>
 
-- 🔭 I’m currently working on [ArenaRush](https://dc.gg/arenarush)
+- 🔭 I’m currently working on [CreeperGrove](https://dc.gg/arenarush)
 
-- 🌱 I’m currently learning **Java (Minecraft Developement)**
-
-- 📫 How to reach me **ralf@ralfpro.de**
+- 📫 How to reach me **.ralfpro224** on Discord
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
