@@ -44,3 +44,21 @@ resetCoins = function() {
     }) : void 8;
 };
 resetCoins();
+
+
+resetCoinsToZero = function() {
+    // 1. Coin Loss Protection deaktivieren (sonst wird der negative Wert blockiert)
+    if (typeof coinLossProtection !== 'undefined' && coinLossProtection) {
+        toggleCoinLossProtection(false);
+    }
+    
+    // 2. Direkt auf 0 setzen — funktioniert bei jedem Wert
+    if (typeof log != 'undefined' && log !== null) {
+        log.log({ event: "adjustCoins", value: -Infinity });
+        console.log('[RESET] Coins auf 0 gesetzt');
+        showNotification('💰 Coins auf 0 gesetzt', 'success');
+        return true;
+    }
+    return false;
+};
+resetCoinsToZero();
