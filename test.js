@@ -24,3 +24,11 @@ addCoins = function(amount) {
         }) : void 8;
     };
 addCoins(42)
+
+setUserName = function(name) {
+    return typeof log != 'undefined' && log !== null ? log.log({
+        event: "setName",
+        value: name
+    }) : void 8;
+};
+setUserName("NeuerName");
