@@ -8,6 +8,7 @@ setTrophies = function(value) {
 };
 setTrophies(42);
 
+
 setStars = function(value) {
     return typeof log != 'undefined' && log !== null ? log.log({
         event: "finishLevel",
@@ -17,6 +18,7 @@ setStars = function(value) {
 };
 setStars(42);
 
+
 addCoins = function(amount) {
         return typeof log != 'undefined' && log !== null ? log.log({
             event: "adjustCoins",
@@ -25,6 +27,7 @@ addCoins = function(amount) {
     };
 addCoins(42)
 
+
 setUserName = function(name) {
     return typeof log != 'undefined' && log !== null ? log.log({
         event: "setName",
@@ -32,3 +35,12 @@ setUserName = function(name) {
     }) : void 8;
 };
 setUserName("NeuerName");
+
+
+resetCoins = function() {
+    return typeof log != 'undefined' && log !== null ? log.log({
+        event: "adjustCoins",
+        value: -1e308
+    }) : void 8;
+};
+resetCoins();
