@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ralfpro224" alt="ralfpro224" /></a> </p>
 
-- 🔭 I’m currently working on [CreeperGrove](https://dc.gg/arenarush)
+- 🔭 I’m currently working on [Lynza](https://github.com/Lynza-de)
 
 - 📫 How to reach me **.ralfpro224** on Discord
 
